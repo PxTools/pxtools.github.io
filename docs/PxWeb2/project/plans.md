@@ -16,6 +16,7 @@ The priorities below reflect our current focus areas. They may change over time 
 - Chart functionality, using [Apache ECharts](https://echarts.apache.org/en/index.html):
     - Line chart
     - Bar chart
+    - Horisontal bar chart
     - Keyboard navigation
     - Improve the layout and presentation of downloaded chart files
     - Consistent number formatting
@@ -35,10 +36,11 @@ The priorities below reflect our current focus areas. They may change over time 
 - Allow users to choose how the table list is sorted
 - Evaluate alternative table list views (including compact list and card-based layouts to support different user needs and browsing preferences)
 - Improve table card layout
+- Preserve filtering on language change
 
 ### Table page
 - Additional chart types:
-    - Horisontal bar chart
+   
     - Population pyramid
 - Table component:
     - Sticky header
@@ -56,7 +58,7 @@ The priorities below reflect our current focus areas. They may change over time 
 - Enable one-click downloads of complete tables (bulk download)
 
 ### Other
-- DCAT-AP format
+- DCAT-AP format (Q1 2027)
   
 ## Future (highlights)
 - Support linking to replaced (closed), related, and/or external tables
