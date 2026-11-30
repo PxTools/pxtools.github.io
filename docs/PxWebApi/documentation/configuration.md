@@ -71,7 +71,7 @@ to either `true` or `false` to determine if aggregations can be overlapping or n
 ##### Menu branch name customization using Alias.txt
 
 By adding a file called Alias.txt (Alias_.txt) to a folder, before generating 
-the Menu.xml as described in the __Install PxWebApi 2 on IIS__ documentation, it is
+the Menu.xml as described in the [Install PxWebApi 2 on IIS](https://www.pxtools.net/PxWebApi/documentation/installation/) documentation, it is
 possible to change the name of the menu branch in the user interface.
 If a folder contains a file called Alias.text when the Menu.xml file is
 generated, the generator will use the text within the Alias.txt file as the
