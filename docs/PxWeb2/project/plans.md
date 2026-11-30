@@ -9,7 +9,6 @@ The priorities below reflect our current focus areas. They may change over time 
     - Subject structure/path (enables searching across the entire subject structure, including short names)
     - Maintable-id
     - Meta-id
-- Enable topic filter sorting by sort code
 
 ### Table page
 - Chart functionality, using [Apache ECharts](https://echarts.apache.org/en/index.html):
