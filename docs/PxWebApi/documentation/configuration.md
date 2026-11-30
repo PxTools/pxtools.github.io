@@ -70,7 +70,8 @@ to either `true` or `false` to determine if aggregations can be overlapping or n
 
 ##### Menu branch name customization using Alias.txt
 
-By adding a file called Alias.txt (Alias_.txt) to a folder it is
+By adding a file called Alias.txt (Alias_.txt) to a folder, before generating 
+the Menu.xml as described in the __Install PxWebApi 2 on IIS__ documentation, it is
 possible to change the name of the menu branch in the user interface.
 If a folder contains a file called Alias.text when the Menu.xml file is
 generated, the generator will use the text within the Alias.txt file as the
@@ -82,10 +83,10 @@ However in the user interface we would like to display the text
 “Projections” when English language is selected and ”Beräkning” when
 Swedish language is selected. The way to accomplish this is:
 - Create two Alias files:
-  -  Alias.txt containing the text “Projections”
+  - Alias.txt containing the text “Projections”
   - Alias_sv.txt containing the text “Beräkning”
 - Place these files in the “Population projections” folder.
-- Generate the Menu.xml file using the Generate database tool.
+- Generate the Menu.xml.
 The user interface will now display the text within the Alias file as
 the branch name in the menu. This text will also be used to
 determine the sort order between the branches on the same level of
