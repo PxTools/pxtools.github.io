@@ -12,7 +12,6 @@ The priorities below reflect our current focus areas. They may change over time 
 - Enable topic filter sorting by sort code
 
 ### Table page
-- Manual pivot
 - Chart functionality, using [Apache ECharts](https://echarts.apache.org/en/index.html):
     - Line chart
     - Bar chart
