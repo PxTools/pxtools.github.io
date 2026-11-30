@@ -80,7 +80,7 @@ determine the sort order between the branches on the same level of
 the menu. If the folder don´t contain an Alias.txt the name of the
 file system folder will be used.
 
-#### CNMM datasource
+##### CNMM datasource
 
 You should only have one database specified, and you must set `DataSource.DataSourceType.CNMM.DatabaseId`
 to match the `id` of the database in `SqlDb.config`.
