@@ -70,15 +70,24 @@ to either `true` or `false` to determine if aggregations can be overlapping or n
 
 ##### Menu branch name customization using Alias.txt
 
-By adding a file called Alias.txt (Alias_.txt) to a folder, before generating 
-the Menu.xml as described in the [Install PxWebApi 2 on IIS](https://www.pxtools.net/PxWebApi/documentation/installation/) documentation, it is
-possible to change the name of the menu branch in the user interface.
-If a folder contains a file called Alias.text when the Menu.xml file is
-generated, the generator will use the text within the Alias.txt file as the
+When generating the `Menu.xml`, as described in the 
+[Install PxWebApi 2 on IIS](https://www.pxtools.net/PxWebApi/documentation/installation/) documentation, 
+the tree structure of the menu is based on the underlying folder structure on the computer holding your PX-files. 
+The branches in the menu will have the same names and sort order as the folders on the computer. 
+By adding a file called `Alias.txt` `(Alias_<LANG>.txt)` to the folder before the `Menu.txt` generating , it 
+is possible to change the name of the menu branch in the user interface.
+The generator will then use the text within the Alias.txt file as the
 branch name instead of the name of the file system folder. This text will also be used to
 determine the sort order between the branches on the same level of
-the menu. If the folder don´t contain an Alias.txt the name of the
-file system folder will be used.
+the menu.
+
+For example, the name of a folder in the file system is “Population projections”. However in the user interface we would like to display the text “Projections” when English language is selected and ”Beräkning” when Swedish language is selected. The way to accomplish this is:
+-	Create two Alias files: 
+--	Alias.txt containing the text “Projections” 
+--	Alias_sv.txt containing the text “Beräkning”
+-	Place these files in the “Population projections” folder.
+-	Generate the Menu.xml.
+The user interface will now display the text within the Alias file as the branch name in the menu. This text will also be used to determine the sort order between the branches on the same level of the menu. If the folder don´t contain an Alias.txt the name of the file system folder will be used.
 
 #### CNMM datasource
 
