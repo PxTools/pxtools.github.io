@@ -77,9 +77,7 @@ The branches in the menu will have the same names and sort order as the folders 
 By adding a file called `Alias.txt` `(Alias_<LANG>.txt)` to the folder before the `Menu.txt` generating , it 
 is possible to change the name of the menu branch in the user interface.
 The generator will then use the text within the Alias.txt file as the
-branch name instead of the name of the file system folder. This text will also be used to
-determine the sort order between the branches on the same level of
-the menu.
+branch name instead of the name of the file system folder. 
 
 For example, the name of a folder in the file system is “Population projections”. However in the user interface we would like to display the text “Projections” when English language is selected and ”Beräkning” when Swedish language is selected. The way to accomplish this is:
 -	Create two Alias files:
