@@ -82,9 +82,9 @@ determine the sort order between the branches on the same level of
 the menu.
 
 For example, the name of a folder in the file system is “Population projections”. However in the user interface we would like to display the text “Projections” when English language is selected and ”Beräkning” when Swedish language is selected. The way to accomplish this is:
--	Create two Alias files: 
---	Alias.txt containing the text “Projections” 
---	Alias_sv.txt containing the text “Beräkning”
+-	Create two Alias files:
+-	Alias.txt containing the text “Projections” 
+-	Alias_sv.txt containing the text “Beräkning”
 -	Place these files in the “Population projections” folder.
 -	Generate the Menu.xml.
 The user interface will now display the text within the Alias file as the branch name in the menu. This text will also be used to determine the sort order between the branches on the same level of the menu. If the folder don´t contain an Alias.txt the name of the file system folder will be used.
