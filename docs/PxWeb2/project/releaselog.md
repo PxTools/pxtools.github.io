@@ -5,6 +5,8 @@ The list below highlights selected improvements and new features in PxWeb. For d
 ## 2026
 
 ### PxWeb 2 
+- Manual pivot of table
+- Enable topic filter sorting by sort code
 - Installation package for PxWeb 2 and PxWebApi 2
 - Show version in the source code
 - Links in global alert component
