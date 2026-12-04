@@ -129,6 +129,7 @@ Open `config/config.js` and set `apiUrl`:
     },
     features: {
       chartEnabled: false,
+      // NOTE: charts are still under development and should be considered experimental. Use at your own risk.
     },
   };
 ```
@@ -262,6 +263,7 @@ In `config/config.js`:
     },
     features: {
       chartEnabled: false,
+      // NOTE: charts are still under development and should be considered experimental. Use at your own risk.
     },
   };
 ```
@@ -283,12 +285,16 @@ In `config/config.js`:
 
 ### Enable/disable use of charts
 
+Chart functionality is still under development and has not been released.
+Charts are experimental; use them at your own risk.
+
 The feature of displaying charts is configured by setting `chartEnabled`
 in `config/config.js`. Example:
 
 ```js
     features: {
       chartEnabled: true,
+      // NOTE: charts are still under development and should be considered experimental. Use at your own risk.
     },
 ```
 
@@ -469,6 +475,7 @@ Toggle:
     },
     features: {
       chartEnabled: false,
+      // NOTE: charts are still under development and should be considered experimental. Use at your own risk.
     },
   };
 ```
@@ -509,6 +516,7 @@ in the `language` section of `config/config.js`.
     },
     features: {
       chartEnabled: false,
+      // NOTE: charts are still under development and should be considered experimental. Use at your own risk.
     },
   };
 ```
